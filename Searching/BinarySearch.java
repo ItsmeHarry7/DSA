@@ -10,11 +10,25 @@ public class BinarySearch {
         System.out.println("Enter the search ele :");
         int serach = new Scanner(System.in).nextInt();
         int pos = binaryIterative(arr,serach);
+        int search = 64;
         if(pos != -1){
-            System.out.println(serach +"ele found at the :"+pos);
-        }else System.out.println(serach + "ele not found !");
+            System.out.println(serach +" ele found at the :"+pos);
+        }else System.out.println(serach + " Wlll ele not found !");
     }
     public static int binaryIterative(int [] arr,int search){
         
+        int low = 0, high = arr.length-1;
+        while(low <= high){
+        int mid = low + (high - low)/2;
+            if(arr[mid] == search){
+                return mid;
+            } else if(search > arr[mid]){
+                low = mid+ 1;
+
+            }else{
+                high = mid - 1;
+            }
+        }
+        return -1;
     }
 }
