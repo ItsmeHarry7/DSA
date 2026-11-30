@@ -37,9 +37,12 @@ public class BinarySearch {
         }
         return -1;
     }
+
+
+// Binary Searching With the recursive method! 
     public static int binaryRecursive(int arr[] , int search,int low, int high){
-       if(low > high) return -1;
-        int mid = low + (high-low)/2;
+       if(low > high) return -1;  //Base condition!
+        int mid = low + (high-low)/2; //mid formula
         if(arr[mid]==search) return mid;
         else if(search > arr[mid]){
           return  binaryRecursive(arr, search, (mid+1), high);
