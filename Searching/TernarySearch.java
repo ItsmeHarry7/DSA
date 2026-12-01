@@ -51,14 +51,38 @@ public class TernarySearch {
 
     // Through the recursive way
     public static int ternaryRecursive(int[] arr, int search, int low, int high) {
-        if (low > high) return -1;
+        if (low > high)
+            return -1;
         int mid1 = low + (high - low) / 3;
         int mid2 = high - (high - low) / 3;
-        if (search == arr[mid1]) return mid1;
-        if (search == arr[mid2]) return mid2;
-        if (search < arr[mid1])  return ternaryRecursive(arr, search, low, mid1 - 1);
-        else if (search > arr[mid2]) return ternaryRecursive(arr, search, mid1 + 1, high);
-        else return ternaryRecursive(arr, search, mid1 + 1, mid2 - 1);
+        if (search == arr[mid1])
+            return mid1;
+        if (search == arr[mid2])
+            return mid2;
+        if (search < arr[mid1])
+            return ternaryRecursive(arr, search, low, mid1 - 1);
+        else if (search > arr[mid2])
+            return ternaryRecursive(arr, search, mid1 + 1, high);
+        else
+            return ternaryRecursive(arr, search, mid1 + 1, mid2 - 1);
 
     }
 }
+
+/*
+ * p s i tr9 (int arr, int search, int low, int high)
+ * if(low > high) return -1;
+ * int mid1 = low + (high - low )/3
+ * int mid2 = high - (high - loq)/3
+ * if02
+ * 
+ * 
+ * 
+ * 
+ 
+ 
+ 
+
+( arr [ mid ] == )
+ * 
+ */
