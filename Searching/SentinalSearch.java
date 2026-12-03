@@ -9,7 +9,7 @@ public class SentinalSearch {
             arr[i] = i;
         }
         System.out.println(Arrays.toString(arr));
-        int search = 80;
+        int search = 71;
 
         // int pos = sentinalIterative(arr, search);
         int pos = sentinalRecursive(arr, search, 0);
@@ -31,12 +31,15 @@ public class SentinalSearch {
     }
 
     public static int sentinalRecursive(int arr[], int search, int i) {
+     if(arr.length == 0) return -1;
         int temp = arr[arr.length - 1];
-        while (arr[i] != search) {
-            return sentinalRecursive(arr, search, i + 1);
+        arr[arr.length-1] = search;
+
+            if (arr[i] != search) {
+            i = sentinalRecursive(arr, search, i + 1);
         }
         arr[arr.length - 1] = temp;
-        if (i < arr.length - 1 || arr[i] == search) {
+        if (i != -1 && (i < arr.length - 1 || arr[i] == search)){
             return i;
         }
 
