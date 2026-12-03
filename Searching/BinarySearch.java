@@ -8,7 +8,9 @@ public class BinarySearch {
         Arrays.sort(arr);
         System.out.println(Arrays.toString(arr));
         System.out.println("Enter the search ele :");
-        int serach = new Scanner(System.in).nextInt();
+        Scanner sc = new Scanner(System.in);
+        int serach = sc.nextInt();
+        
         
        //int pos = binaryIterative(arr, serach); // calling the iterative function
         int pos = binaryRecursive(arr, serach,0,arr.length-1); //calling the recursive function
@@ -19,7 +21,7 @@ public class BinarySearch {
         } else
             System.out.println(serach + " ele not found !");
 
-            
+            sc.close();
     }
     public static int binaryIterative(int[] arr, int search) {
         int low = 0, high = arr.length - 1;
