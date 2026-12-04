@@ -14,9 +14,9 @@ Instead of listing every single file (since I'm constantly adding more!), here i
 * **`Searching/`** — Finding elements fast using Linear and Binary Search.
 * **`Sorting/`** — Soarting elements with different sorting algo..
 * **`String/`** — Performing different operations on string.
-* **`Collections/`** -Comming soon...
-* **`Map/`** - comming soon..
-* **`Recursion/`** comming soon ..
+* **`Collections/`** -Coming soon...
+* **`Map/`** - coming soon..
+* **`Recursion/`** coming soon ..
 
 ---
 
