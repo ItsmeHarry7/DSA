@@ -12,7 +12,11 @@ Instead of listing every single file (since I'm constantly adding more!), here i
 
 * **`Arrays/`** — Logic building with arrays: finding min/max values, runner-ups, element frequencies, and shifting zeros around.
 * **`Searching/`** — Finding elements fast using Linear and Binary Search.
-* *(More folders coming soon as I explore new topics!)*
+* **`Sorting/`** — Soarting elements with different sorting algo..
+* **`String/`** — Performing different operations on string.
+* **`Collections/`** -Comming soon...
+* **`Map/`** - comming soon..
+* **`Recursion/`** comming soon ..
 
 ---
 
@@ -40,9 +44,9 @@ java FolderName.FileName
 - [x] `Array = [tricks, basics, advance]`
 - [ ] `String = {"Basic", "Advance", "tricks"}`
 - [x] Searching algorithms
-- [ ] Sorting algorithms
+- [x] Sorting algorithms
 - [ ] String manipulation puzzles
-- [ ] Recursion & backtracking
+- [x] Recursion & backtracking
 - [ ] Linked Lists, Stacks & Queues
 
 ---
@@ -52,6 +56,8 @@ java FolderName.FileName
 Hey! I'm **Harish** (call me **Harii..**), a coding enthusiast who loves solving logic puzzles, exploring Java, and building projects just for the fun of it. When I'm not untangling loops or debugging code, I'm always looking for cool new tech concepts to experiment with.
 
 Since I'm doing this out of pure curiosity and love for coding, my solutions might not always be the shortest—they're just how I thought through the problem at the time. If you spot a cooler trick, want to talk about code, or just want to say hi, feel free to reach out!
+
+Explore more Repo's in my account ;)
 
 Catch up with me :)
 * 📧 **Email:** [iam.harish018@gmail.com](mailto:iam.harish018@gmail.com)
