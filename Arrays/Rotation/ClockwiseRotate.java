@@ -22,8 +22,8 @@ public class ClockwiseRotate {
 
 
         // System.out.println(Arrays.toString(arr));
-        // int temp = arr[0];
         // for(int j = 0; j<3;j++){
+            // int temp = arr[0];
         //     for(int i = 1; i < arr.length;i++){
         //     arr[i-1]= arr[i];
         // }

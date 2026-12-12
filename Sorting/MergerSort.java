@@ -8,6 +8,8 @@ public class MergerSort {
     System.out.println(Arrays.toString(arr));
     mergerSort(arr,0,arr.length-1);
     System.out.println((Arrays.toString(arr)));
+
+    
     }
     public static void mergerSort(int [] arr, int low, int high){
     if(low < high){
